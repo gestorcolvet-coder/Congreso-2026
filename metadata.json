@@ -1,0 +1,5 @@
+{
+  "name": "Dashboard de Patrocinios Congreso Nacional 2026",
+  "description": "Una aplicación para gestionar y visualizar en tiempo real el estado de los patrocinios de un congreso, incluyendo ingresos y disponibilidad de stands.",
+  "requestFramePermissions": []
+}
